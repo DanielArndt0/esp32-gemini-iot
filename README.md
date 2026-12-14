@@ -1,3 +1,9 @@
+> [!WARNING]
+> **Archived repository**
+>
+> This repository has been archived and is retained for historical reference only. Active development has moved to [mcc-embedded/esp32-gemini](https://github.com/mcc-embedded/esp32-gemini). Please use the organization repository for current development and updates.
+>
+<!-- mcc-archive-notice -->
 # Embedded Gemini Client Demo
 
 An embedded systems demo project using an **ESP32 (Heltec LoRa 32 V2)** with an **SSD1306 OLED display**, **Wi-Fi connectivity**, and **Google Gemini API** integration.
